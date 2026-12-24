@@ -260,5 +260,7 @@ Inconsistencies spotted in the current code and configuration, worth fixing befo
 **Author**
 
 Nagalakshmi Kaleti
+
 Aspiring Data Analyst
+
 Skills : Python|SQL|Excel|PowerBI|Exploratory Data Analysis
