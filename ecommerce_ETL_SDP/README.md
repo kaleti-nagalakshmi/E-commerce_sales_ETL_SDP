@@ -256,7 +256,9 @@ Inconsistencies spotted in the current code and configuration, worth fixing befo
 3. Run the full pipeline and confirm all Gold datasets are created and refreshed.
 4. Validate totals and reconcile Gold revenue against `gold_delivered_orders`.
 5. Decide whether order counts mean order records or distinct order IDs, based on source grain.
+
 **Author**
+
 Nagalakshmi Kaleti
 Aspiring Data Analyst
 Skills : Python|SQL|Excel|PowerBI|Exploratory Data Analysis
