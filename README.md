@@ -220,6 +220,22 @@ display(spark.read.table("workspace.default.gold_payment_analysis").orderBy("rev
 | Gold | `gold_sales_summary` | Not implemented |
 
 This document records implementation steps and code supplied so far; it does not claim every pipeline update or validation has succeeded.
+## Dashboard
+
+### KPI Cards
+![KPI Cards](dashboards/KPIcard_for_ecommerce_sales.png)
+
+### Order Cycle Analysis
+![Order Cycle](dashboards/order_cycle.png)
+
+### Payment Analysis
+![Payment Analysis](dashboards/payment_analysis.png)
+
+### Product Analysis
+![Product Analysis](dashboards/product_analysis.png)
+
+### Sales Analysis
+![Sales Analysis](dashboards/sales_analysis.png)
 
 ## Implementation Notes
 
