@@ -226,22 +226,7 @@ This document records implementation steps and code supplied so far; it does not
 - Do **not** place manual checkpoint or schema-tracking folders inside the landing directory.
 - Do not drop or overwrite existing tables without checking dependencies and confirming the target.
 - Deduplication must use the true business grain. If an order can contain multiple product lines, `order_id` alone is not a safe unique key.
-## Dashboard
 
-### KPI Cards
-![KPI Cards](dashboards/KPIcard_for_ecommerce_sales.png)
-
-### Order Cycle Analysis
-![Order Cycle](dashboards/order_cycle.png)
-
-### Payment Analysis
-![Payment Analysis](dashboards/payment_analysis.png)
-
-### Product Analysis
-![Product Analysis](dashboards/product_analysis.png)
-
-### Sales Analysis
-![Sales Analysis](dashboards/sales_analysis.png)
 
 ## Known Issues
 
