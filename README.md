@@ -30,7 +30,7 @@ An end-to-end e-commerce sales data pipeline built on **Databricks** using the *
 
 Transformations are written in Python/PySpark. SQL may optionally be used for inspection but is not the primary implementation approach.
 ## ARCHITECTURE
-![Project Architecture1](ecommerce_ETL_SDP/image/BSG.jpg)
+![Project Architecture1](ecommerce_ETL_SDP/image/BSG.png)
 
 
 
