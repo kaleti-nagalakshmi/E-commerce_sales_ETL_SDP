@@ -223,19 +223,19 @@ This document records implementation steps and code supplied so far; it does not
 ## Dashboard
 
 ### KPI Cards
-![KPI Cards](dashboards/KPIcard_for_ecommerce_sales.png)
+![KPI Cards](ecommerce_ETL_SDP/dashboards/KPIcard_for_ecommerce_sales.png)
 
 ### Order Cycle Analysis
-![Order Cycle](dashboards/order_cycle.png)
+![Order Cycle](ecommerce_ETL_SDP/dashboards/order_cycle.png)
 
 ### Payment Analysis
-![Payment Analysis](dashboards/payment_analysis.png)
+![Payment Analysis](ecommerce_ETL_SDP/dashboards/payment_analysis.png)
 
 ### Product Analysis
-![Product Analysis](dashboards/product_analysis.png)
+![Product Analysis](ecommerce_ETL_SDP/dashboards/product_analysis.png)
 
 ### Sales Analysis
-![Sales Analysis](dashboards/sales_analysis.png)
+![Sales Analysis](ecommerce_ETL_SDP/dashboards/sales_analysis.png)
 
 ## Implementation Notes
 
